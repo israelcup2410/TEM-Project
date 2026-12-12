@@ -2,9 +2,37 @@
 
 Add one row per attempt. No chat links have been entered yet. Use "Unavailable" if the interface does not provide a share link, and reference screenshots instead.
 
-| Question | Interface | Model label as displayed | Attempt | Date | Chat link | Screenshot paths | Outcome and explanation |
+| Question | Model label as displayed | Attempt | Chat link | Screenshot paths |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Q1 or Q2 | To fill | To fill or undisclosed | 01–05 | To fill | Pending | Pending | Pending |
+| Q1 | Deepseek | 01–05 | [Link](https://chat.deepseek.com/share/bc7s3f9re7wxeiqo0o) | None |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Q1 | Deepseek | 02–05 | [Link](https://chat.deepseek.com/share/4uqjqe3k5b159azbsw) | None |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Q1 | Deepseek | 03–05 | [Link](https://chat.deepseek.com/share/g3vwto17sdu6q23edk) | None |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Q1 | Deepseek | 04–05 | [Link](https://chat.deepseek.com/share/4erulbk85dkq9vv30j) | None |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Q1 | Deepseek | 05–05 | [Link](https://chat.deepseek.com/share/nxvlu0m5vin4wqkfza) | None |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Q1 | ChatGPT Free Account | 01–05 | [Link](https://chat.deepseek.com/share/bc7s3f9re7wxeiqo0o) | None |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Q1 | ChatGPT Free Account | 02–05 | [Link](https://chat.deepseek.com/share/bc7s3f9re7wxeiqo0o) | None |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Q1 | ChatGPT Free Account | 03–05 | [Link](https://chat.deepseek.com/share/bc7s3f9re7wxeiqo0o) | None |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Q1 | ChatGPT Free Account | 04–05 | [Link](https://chat.deepseek.com/share/bc7s3f9re7wxeiqo0o) | None |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Q1 | ChatGPT Free Account | 05–05 | [Link](https://chat.deepseek.com/share/bc7s3f9re7wxeiqo0o) | None |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Q2 | ChatGPT Free withough account| 01–05 | None| [Screenshots]() |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Q2 | ChatGPT Free withough account| 02–05 | None| [Screenshots]() |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Q2 | ChatGPT Free withough account| 03–05 | None| [Screenshots]() |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Q2 | ChatGPT Free withough account| 04–05 | None| [Screenshots]() |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Q2 | ChatGPT Free withough account| 05–05 | None| [Screenshots]() |
 
 ## Question 1 — velocity reversal
 
