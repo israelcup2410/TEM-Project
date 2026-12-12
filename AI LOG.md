@@ -2,6 +2,7 @@
 
 Project: TEM Project — Magnetic Monopoles, Field Angular Momentum, and Conical Motion.
 Tool: ChatGPT. This is a retrospective summary of assistance visible in the project conversation; no exact model version or unseen interaction is asserted.
+Chat Link: https://chatgpt.com/share/6b1d242f-1224-83e9-9b4c-43b0ca5a646c
 
 ## 2026-12-11 — Theory and Simulation A
 
