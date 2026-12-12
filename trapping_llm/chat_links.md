@@ -14,11 +14,11 @@ Add one row per attempt. No chat links have been entered yet. Use "Unavailable" 
 | Q1 | ChatGPT Free Account | 03–05 | [Link](https://chat.deepseek.com/share/bc7s3f9re7wxeiqo0o) | None |
 | Q1 | ChatGPT Free Account | 04–05 | [Link](https://chat.deepseek.com/share/bc7s3f9re7wxeiqo0o) | None |
 | Q1 | ChatGPT Free Account | 05–05 | [Link](https://chat.deepseek.com/share/bc7s3f9re7wxeiqo0o) | None |
-| Q2 | ChatGPT Free withough account| 01–05 | None| [Screenshots](trapping_llm/screenshots/ChatGPT_Q2_Chat1) |
-| Q2 | ChatGPT Free withough account| 02–05 | None| [Screenshots](trapping_llm/screenshots/ChatGPT_Q2_Chat2) |
-| Q2 | ChatGPT Free withough account| 03–05 | None| [Screenshots](trapping_llm/screenshots/ChatGPT_Q2_Chat3) |
-| Q2 | ChatGPT Free withough account| 04–05 | None| [Screenshots](trapping_llm/screenshots/ChatGPT_Q2_Chat4) |
-| Q2 | ChatGPT Free withough account| 05–05 | None| [Screenshots](trapping_llm/screenshots/ChatGPT_Q2_Chat5) |
+| Q2 | ChatGPT Free withough account| 01–05 | None| [Screenshots](TEM-Project/trapping_llm/screenshots/ChatGPT_Q2_Chat1) |
+| Q2 | ChatGPT Free withough account| 02–05 | None| [Screenshots](TEM-Project/trapping_llm/screenshots/ChatGPT_Q2_Chat2) |
+| Q2 | ChatGPT Free withough account| 03–05 | None| [Screenshots](TEM-Project/trapping_llm/screenshots/ChatGPT_Q2_Chat3) |
+| Q2 | ChatGPT Free withough account| 04–05 | None| [Screenshots](TEM-Project/trapping_llm/screenshots/ChatGPT_Q2_Chat4) |
+| Q2 | ChatGPT Free withough account| 05–05 | None| [Screenshots](TEM-Project/trapping_llm/screenshots/ChatGPT_Q2_Chat5) |
 | Q2 | Deepseek | 01–05 | [Link](https://chat.deepseek.com/share/bc7s3f9re7wxeiqo0o) | None |
 | Q2 | Deepseek | 02–05 | [Link](https://chat.deepseek.com/share/4uqjqe3k5b159azbsw) | None |
 | Q2 | Deepseek | 03–05 | [Link](https://chat.deepseek.com/share/g3vwto17sdu6q23edk) | None |
